@@ -6,7 +6,7 @@ import os
 # =========================
 # AYARLAR
 # =========================
-BASE_DIR = "/home/merve/camera_calibration/calibrate_img"                  # 1.0, 1.2, ... klasörlerinin bulunduğu ana klasör
+BASE_DIR = "/home/ahmet/camera_calibration/calibrate_img"                  # 1.0, 1.2, ... klasörlerinin bulunduğu ana klasör
 CHECKERBOARD = (8, 6)           # iç köşe sayısı
 SQUARE_SIZE = 30.0              # mm
 OUTPUT_DIR = "calibration_results"
